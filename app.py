@@ -1,7 +1,6 @@
 import pickle
 import streamlit as st
 import pandas as pd
-from sklearn.preprocessing import StandardScaler
 #load the model
 model=pickle.load(open("model-diab-prediction.pkl","rb"))
 scaler= pickle.load(open("scaler-diab-prediction.pkl","rb"))
